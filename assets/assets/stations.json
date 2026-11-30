@@ -1,0 +1,2387 @@
+{
+  "stations": [
+    {
+      "name": "Terminal Chimpu Ocllo",
+      "slug": "metropolitano-terminal-chimpu-ocllo",
+      "troncal": 1,
+      "lat": -11.896046,
+      "lon": -77.037381,
+      "sequence": 1,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 11",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 11"
+        }
+      ],
+      "isTerminal": true
+    },
+    {
+      "name": "Estación Los Incas",
+      "slug": "metropolitano-estacion-los-incas",
+      "troncal": 5,
+      "lat": -11.9155499,
+      "lon": -77.0481033,
+      "sequence": 5,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 11",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 11"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Andrés Belaúnde",
+      "slug": "metropolitano-estacion-andres-belaunde",
+      "troncal": 9,
+      "lat": -11.9351686,
+      "lon": -77.0564613,
+      "sequence": 9,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 11",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 11"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación 22 de Agosto",
+      "slug": "metropolitano-estacion-22-de-agosto",
+      "troncal": 11,
+      "lat": -11.9466129,
+      "lon": -77.0605848,
+      "sequence": 11,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 11",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 11"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Las Vegas",
+      "slug": "metropolitano-estacion-las-vegas",
+      "troncal": 13,
+      "lat": -11.9550478,
+      "lon": -77.0599239,
+      "sequence": 13,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 11",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 11"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Universidad",
+      "slug": "metropolitano-estacion-universidad",
+      "troncal": 15,
+      "lat": -11.9622965,
+      "lon": -77.062468,
+      "sequence": 15,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 11",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 11"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Terminal Naranjal",
+      "slug": "metropolitano-terminal-naranjal",
+      "troncal": 19,
+      "lat": -11.9813781,
+      "lon": -77.0588368,
+      "sequence": 19,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        },
+        {
+          "name": "Expreso 10",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 10"
+        },
+        {
+          "name": "Super Expreso",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso"
+        },
+        {
+          "name": "Super Expreso Norte",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso Norte"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": true
+    },
+    {
+      "name": "Estación Izaguirre",
+      "slug": "metropolitano-estacion-izaguirre",
+      "troncal": 20,
+      "lat": -11.9894278,
+      "lon": -77.0569943,
+      "sequence": 20,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Pacífico",
+      "slug": "metropolitano-estacion-pacifico",
+      "troncal": 21,
+      "lat": -11.9944629,
+      "lon": -77.0562587,
+      "sequence": 21,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Independencia",
+      "slug": "metropolitano-estacion-independencia",
+      "troncal": 22,
+      "lat": -11.9983267,
+      "lon": -77.0552502,
+      "sequence": 22,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        },
+        {
+          "name": "Expreso 10",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 10"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Los Jazmines",
+      "slug": "metropolitano-estacion-los-jazmines",
+      "troncal": 23,
+      "lat": -12.0018228,
+      "lon": -77.0548089,
+      "sequence": 23,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Tomás Valle",
+      "slug": "metropolitano-estacion-tomas-valle",
+      "troncal": 24,
+      "lat": -12.006515,
+      "lon": -77.0539835,
+      "sequence": 24,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación El Milagro",
+      "slug": "metropolitano-estacion-el-milagro",
+      "troncal": 25,
+      "lat": -12.0112766,
+      "lon": -77.0529377,
+      "sequence": 25,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Honorio Delgado",
+      "slug": "metropolitano-estacion-honorio-delgado",
+      "troncal": 26,
+      "lat": -12.017744,
+      "lon": -77.0514566,
+      "sequence": 26,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        },
+        {
+          "name": "Expreso 10",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 10"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación UNI",
+      "slug": "metropolitano-estacion-uni",
+      "troncal": 27,
+      "lat": -12.0242447,
+      "lon": -77.0488235,
+      "sequence": 27,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Parque del Trabajo",
+      "slug": "metropolitano-estacion-parque-del-trabajo",
+      "troncal": 28,
+      "lat": -12.0295935,
+      "lon": -77.0442406,
+      "sequence": 28,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Caquetá",
+      "slug": "metropolitano-estacion-caqueta",
+      "troncal": 29,
+      "lat": -12.0365072,
+      "lon": -77.0436446,
+      "sequence": 29,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Ramón Castilla",
+      "slug": "metropolitano-estacion-ramon-castilla",
+      "troncal": 30,
+      "lat": -12.0439793,
+      "lon": -77.0415145,
+      "sequence": 30,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        },
+        {
+          "name": "Expreso 10",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 10"
+        },
+        {
+          "name": "Super Expreso",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso"
+        },
+        {
+          "name": "Super Expreso Norte",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso Norte"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Papa León XIV / Tacna",
+      "slug": "metropolitano-estacion-tacna-al-sur",
+      "troncal": 31,
+      "lat": -12.0462159,
+      "lon": -77.0377979,
+      "sequence": 31,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Señor de los Milagros / Tacna",
+      "slug": "metropolitano-estacion-tacna-al-norte",
+      "troncal": 32,
+      "lat": -12.046504,
+      "lon": -77.0372492,
+      "sequence": 32,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Jirón de la Unión al Sur",
+      "slug": "metropolitano-estacion-jiron-de-la-union-al-sur",
+      "troncal": 33,
+      "lat": -12.04857,
+      "lon": -77.03397,
+      "sequence": 33,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Jirón de la Unión al Norte",
+      "slug": "metropolitano-estacion-jiron-de-la-union-al-norte",
+      "troncal": 34,
+      "lat": -12.049426,
+      "lon": -77.032602,
+      "sequence": 34,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Colmena",
+      "slug": "metropolitano-estacion-colmena",
+      "troncal": 35,
+      "lat": -12.0524481,
+      "lon": -77.0329552,
+      "sequence": 35,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        },
+        {
+          "name": "Expreso 10",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 10"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación 2 de Mayo al Norte",
+      "slug": "metropolitano-estacion-2-de-mayo-al-norte",
+      "troncal": 36,
+      "lat": -12.045631,
+      "lon": -77.04286,
+      "sequence": 36,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación 2 de Mayo al Sur",
+      "slug": "metropolitano-estacion-2-de-mayo-al-sur",
+      "troncal": 37,
+      "lat": -12.047121,
+      "lon": -77.042736,
+      "sequence": 37,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Quilca - El Peruano",
+      "slug": "metropolitano-estacion-quilca-el-peruano",
+      "troncal": 38,
+      "lat": -12.051936,
+      "lon": -77.042293,
+      "sequence": 38,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación España",
+      "slug": "metropolitano-estacion-espana",
+      "troncal": 39,
+      "lat": -12.057193,
+      "lon": -77.041832,
+      "sequence": 39,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Central",
+      "slug": "metropolitano-estacion-central",
+      "troncal": 40,
+      "lat": -12.057649,
+      "lon": -77.035978,
+      "sequence": 40,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Regular D",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular D"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        },
+        {
+          "name": "Expreso 10",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 10"
+        },
+        {
+          "name": "Super Expreso",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso"
+        },
+        {
+          "name": "Super Expreso Norte",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso Norte"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Estadio Nacional",
+      "slug": "metropolitano-estacion-estadio-nacional",
+      "troncal": 41,
+      "lat": -12.0689119,
+      "lon": -77.0319682,
+      "sequence": 41,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación México",
+      "slug": "metropolitano-estacion-mexico",
+      "troncal": 42,
+      "lat": -12.076847,
+      "lon": -77.0289097,
+      "sequence": 42,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Canadá",
+      "slug": "metropolitano-estacion-canada",
+      "troncal": 43,
+      "lat": -12.0822854,
+      "lon": -77.0266475,
+      "sequence": 43,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Javier Prado",
+      "slug": "metropolitano-estacion-javier-prado",
+      "troncal": 44,
+      "lat": -12.0896508,
+      "lon": -77.0233167,
+      "sequence": 44,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Canaval y Moreyra",
+      "slug": "metropolitano-estacion-canaval-y-moreyra",
+      "troncal": 45,
+      "lat": -12.0959074,
+      "lon": -77.0246797,
+      "sequence": 45,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Aramburú",
+      "slug": "metropolitano-estacion-aramburu",
+      "troncal": 46,
+      "lat": -12.1026529,
+      "lon": -77.027326,
+      "sequence": 46,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Domingo Orué",
+      "slug": "metropolitano-estacion-domingo-orue",
+      "troncal": 47,
+      "lat": -12.1084835,
+      "lon": -77.0264406,
+      "sequence": 47,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Angamos",
+      "slug": "metropolitano-estacion-angamos",
+      "troncal": 48,
+      "lat": -12.1133038,
+      "lon": -77.0259784,
+      "sequence": 48,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        },
+        {
+          "name": "Super Expreso",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso"
+        },
+        {
+          "name": "Super Expreso Norte",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso Norte"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Ricardo Palma",
+      "slug": "metropolitano-estacion-ricardo-palma",
+      "troncal": 49,
+      "lat": -12.1189764,
+      "lon": -77.0259269,
+      "sequence": 49,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Benavides",
+      "slug": "metropolitano-estacion-benavides",
+      "troncal": 50,
+      "lat": -12.1251933,
+      "lon": -77.0241992,
+      "sequence": 50,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación 28 de Julio",
+      "slug": "metropolitano-estacion-28-de-julio",
+      "troncal": 51,
+      "lat": -12.1294593,
+      "lon": -77.02284,
+      "sequence": 51,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 2",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 2"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Super Expreso",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Plaza de Flores",
+      "slug": "metropolitano-estacion-plaza-de-flores",
+      "troncal": 52,
+      "lat": -12.1356882,
+      "lon": -77.0187751,
+      "sequence": 52,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 5",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 5"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Balta",
+      "slug": "metropolitano-estacion-balta",
+      "troncal": 53,
+      "lat": -12.1404216,
+      "lon": -77.0177918,
+      "sequence": 53,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Bulevar",
+      "slug": "metropolitano-estacion-bulevar",
+      "troncal": 54,
+      "lat": -12.1483726,
+      "lon": -77.0201518,
+      "sequence": 54,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Unión",
+      "slug": "metropolitano-estacion-union",
+      "troncal": 55,
+      "lat": -12.1528676,
+      "lon": -77.0196993,
+      "sequence": 55,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Escuela Militar",
+      "slug": "metropolitano-estacion-escuela-militar",
+      "troncal": 56,
+      "lat": -12.1596888,
+      "lon": -77.0189527,
+      "sequence": 56,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Terán",
+      "slug": "metropolitano-estacion-teran",
+      "troncal": 57,
+      "lat": -12.1686683,
+      "lon": -77.0185915,
+      "sequence": 57,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Estación Rosario de Villa",
+      "slug": "metropolitano-estacion-rosario-de-villa",
+      "troncal": 58,
+      "lat": -12.1734984,
+      "lon": -77.0146935,
+      "sequence": 58,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        }
+      ],
+      "isTerminal": false
+    },
+    {
+      "name": "Terminal Matellini",
+      "slug": "metropolitano-terminal-matellini",
+      "troncal": 59,
+      "lat": -12.1786058,
+      "lon": -77.0102181,
+      "sequence": 59,
+      "services": [
+        {
+          "name": "Regular A",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular A"
+        },
+        {
+          "name": "Regular B",
+          "direction": "north",
+          "color": "#007BFF",
+          "description": "Regular B"
+        },
+        {
+          "name": "Expreso 3",
+          "direction": "north",
+          "color": "#FF6B00",
+          "description": "Expreso 3"
+        },
+        {
+          "name": "Super Expreso Norte",
+          "direction": "north",
+          "color": "#FF0000",
+          "description": "Super Expreso Norte"
+        },
+        {
+          "name": "Lechucero L",
+          "direction": "north",
+          "color": "#800080",
+          "description": "Lechucero L (nocturno)"
+        }
+      ],
+      "isTerminal": true
+    }
+  ],
+  "routes": [
+    {
+      "name": "Regular A",
+      "direction": "north",
+      "color": "#007BFF",
+      "description": "Regular A",
+      "stops": [
+        {
+          "troncal": 1,
+          "name": "Terminal Chimpu Ocllo"
+        },
+        {
+          "troncal": 5,
+          "name": "Estación Los Incas"
+        },
+        {
+          "troncal": 9,
+          "name": "Estación Andrés Belaúnde"
+        },
+        {
+          "troncal": 11,
+          "name": "Estación 22 de Agosto"
+        },
+        {
+          "troncal": 13,
+          "name": "Estación Las Vegas"
+        },
+        {
+          "troncal": 15,
+          "name": "Estación Universidad"
+        },
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        },
+        {
+          "troncal": 20,
+          "name": "Estación Izaguirre"
+        },
+        {
+          "troncal": 21,
+          "name": "Estación Pacífico"
+        },
+        {
+          "troncal": 22,
+          "name": "Estación Independencia"
+        },
+        {
+          "troncal": 23,
+          "name": "Estación Los Jazmines"
+        },
+        {
+          "troncal": 24,
+          "name": "Estación Tomás Valle"
+        },
+        {
+          "troncal": 25,
+          "name": "Estación El Milagro"
+        },
+        {
+          "troncal": 26,
+          "name": "Estación Honorio Delgado"
+        },
+        {
+          "troncal": 27,
+          "name": "Estación UNI"
+        },
+        {
+          "troncal": 28,
+          "name": "Estación Parque del Trabajo"
+        },
+        {
+          "troncal": 29,
+          "name": "Estación Caquetá"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 31,
+          "name": "Estación Papa León XIV / Tacna"
+        },
+        {
+          "troncal": 32,
+          "name": "Estación Señor de los Milagros / Tacna"
+        },
+        {
+          "troncal": 33,
+          "name": "Estación Jirón de la Unión al Sur"
+        },
+        {
+          "troncal": 34,
+          "name": "Estación Jirón de la Unión al Norte"
+        },
+        {
+          "troncal": 35,
+          "name": "Estación Colmena"
+        },
+        {
+          "troncal": 36,
+          "name": "Estación 2 de Mayo al Norte"
+        },
+        {
+          "troncal": 37,
+          "name": "Estación 2 de Mayo al Sur"
+        },
+        {
+          "troncal": 38,
+          "name": "Estación Quilca - El Peruano"
+        },
+        {
+          "troncal": 39,
+          "name": "Estación España"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        },
+        {
+          "troncal": 41,
+          "name": "Estación Estadio Nacional"
+        },
+        {
+          "troncal": 42,
+          "name": "Estación México"
+        },
+        {
+          "troncal": 43,
+          "name": "Estación Canadá"
+        },
+        {
+          "troncal": 44,
+          "name": "Estación Javier Prado"
+        },
+        {
+          "troncal": 45,
+          "name": "Estación Canaval y Moreyra"
+        },
+        {
+          "troncal": 46,
+          "name": "Estación Aramburú"
+        },
+        {
+          "troncal": 47,
+          "name": "Estación Domingo Orué"
+        },
+        {
+          "troncal": 48,
+          "name": "Estación Angamos"
+        },
+        {
+          "troncal": 49,
+          "name": "Estación Ricardo Palma"
+        },
+        {
+          "troncal": 50,
+          "name": "Estación Benavides"
+        },
+        {
+          "troncal": 51,
+          "name": "Estación 28 de Julio"
+        },
+        {
+          "troncal": 52,
+          "name": "Estación Plaza de Flores"
+        },
+        {
+          "troncal": 53,
+          "name": "Estación Balta"
+        },
+        {
+          "troncal": 54,
+          "name": "Estación Bulevar"
+        },
+        {
+          "troncal": 55,
+          "name": "Estación Unión"
+        },
+        {
+          "troncal": 56,
+          "name": "Estación Escuela Militar"
+        },
+        {
+          "troncal": 57,
+          "name": "Estación Terán"
+        },
+        {
+          "troncal": 58,
+          "name": "Estación Rosario de Villa"
+        },
+        {
+          "troncal": 59,
+          "name": "Terminal Matellini"
+        }
+      ]
+    },
+    {
+      "name": "Regular B",
+      "direction": "north",
+      "color": "#007BFF",
+      "description": "Regular B",
+      "stops": [
+        {
+          "troncal": 1,
+          "name": "Terminal Chimpu Ocllo"
+        },
+        {
+          "troncal": 5,
+          "name": "Estación Los Incas"
+        },
+        {
+          "troncal": 9,
+          "name": "Estación Andrés Belaúnde"
+        },
+        {
+          "troncal": 11,
+          "name": "Estación 22 de Agosto"
+        },
+        {
+          "troncal": 13,
+          "name": "Estación Las Vegas"
+        },
+        {
+          "troncal": 15,
+          "name": "Estación Universidad"
+        },
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        },
+        {
+          "troncal": 20,
+          "name": "Estación Izaguirre"
+        },
+        {
+          "troncal": 21,
+          "name": "Estación Pacífico"
+        },
+        {
+          "troncal": 22,
+          "name": "Estación Independencia"
+        },
+        {
+          "troncal": 23,
+          "name": "Estación Los Jazmines"
+        },
+        {
+          "troncal": 24,
+          "name": "Estación Tomás Valle"
+        },
+        {
+          "troncal": 25,
+          "name": "Estación El Milagro"
+        },
+        {
+          "troncal": 26,
+          "name": "Estación Honorio Delgado"
+        },
+        {
+          "troncal": 27,
+          "name": "Estación UNI"
+        },
+        {
+          "troncal": 28,
+          "name": "Estación Parque del Trabajo"
+        },
+        {
+          "troncal": 29,
+          "name": "Estación Caquetá"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 31,
+          "name": "Estación Papa León XIV / Tacna"
+        },
+        {
+          "troncal": 32,
+          "name": "Estación Señor de los Milagros / Tacna"
+        },
+        {
+          "troncal": 33,
+          "name": "Estación Jirón de la Unión al Sur"
+        },
+        {
+          "troncal": 34,
+          "name": "Estación Jirón de la Unión al Norte"
+        },
+        {
+          "troncal": 35,
+          "name": "Estación Colmena"
+        },
+        {
+          "troncal": 36,
+          "name": "Estación 2 de Mayo al Norte"
+        },
+        {
+          "troncal": 37,
+          "name": "Estación 2 de Mayo al Sur"
+        },
+        {
+          "troncal": 38,
+          "name": "Estación Quilca - El Peruano"
+        },
+        {
+          "troncal": 39,
+          "name": "Estación España"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        },
+        {
+          "troncal": 41,
+          "name": "Estación Estadio Nacional"
+        },
+        {
+          "troncal": 42,
+          "name": "Estación México"
+        },
+        {
+          "troncal": 43,
+          "name": "Estación Canadá"
+        },
+        {
+          "troncal": 44,
+          "name": "Estación Javier Prado"
+        },
+        {
+          "troncal": 45,
+          "name": "Estación Canaval y Moreyra"
+        },
+        {
+          "troncal": 46,
+          "name": "Estación Aramburú"
+        },
+        {
+          "troncal": 47,
+          "name": "Estación Domingo Orué"
+        },
+        {
+          "troncal": 48,
+          "name": "Estación Angamos"
+        },
+        {
+          "troncal": 49,
+          "name": "Estación Ricardo Palma"
+        },
+        {
+          "troncal": 50,
+          "name": "Estación Benavides"
+        },
+        {
+          "troncal": 51,
+          "name": "Estación 28 de Julio"
+        },
+        {
+          "troncal": 52,
+          "name": "Estación Plaza de Flores"
+        },
+        {
+          "troncal": 53,
+          "name": "Estación Balta"
+        },
+        {
+          "troncal": 54,
+          "name": "Estación Bulevar"
+        },
+        {
+          "troncal": 55,
+          "name": "Estación Unión"
+        },
+        {
+          "troncal": 56,
+          "name": "Estación Escuela Militar"
+        },
+        {
+          "troncal": 57,
+          "name": "Estación Terán"
+        },
+        {
+          "troncal": 58,
+          "name": "Estación Rosario de Villa"
+        },
+        {
+          "troncal": 59,
+          "name": "Terminal Matellini"
+        }
+      ]
+    },
+    {
+      "name": "Regular D",
+      "direction": "north",
+      "color": "#007BFF",
+      "description": "Regular D",
+      "stops": [
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        },
+        {
+          "troncal": 20,
+          "name": "Estación Izaguirre"
+        },
+        {
+          "troncal": 21,
+          "name": "Estación Pacífico"
+        },
+        {
+          "troncal": 22,
+          "name": "Estación Independencia"
+        },
+        {
+          "troncal": 23,
+          "name": "Estación Los Jazmines"
+        },
+        {
+          "troncal": 24,
+          "name": "Estación Tomás Valle"
+        },
+        {
+          "troncal": 25,
+          "name": "Estación El Milagro"
+        },
+        {
+          "troncal": 26,
+          "name": "Estación Honorio Delgado"
+        },
+        {
+          "troncal": 27,
+          "name": "Estación UNI"
+        },
+        {
+          "troncal": 28,
+          "name": "Estación Parque del Trabajo"
+        },
+        {
+          "troncal": 29,
+          "name": "Estación Caquetá"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 31,
+          "name": "Estación Papa León XIV / Tacna"
+        },
+        {
+          "troncal": 32,
+          "name": "Estación Señor de los Milagros / Tacna"
+        },
+        {
+          "troncal": 33,
+          "name": "Estación Jirón de la Unión al Sur"
+        },
+        {
+          "troncal": 34,
+          "name": "Estación Jirón de la Unión al Norte"
+        },
+        {
+          "troncal": 35,
+          "name": "Estación Colmena"
+        },
+        {
+          "troncal": 36,
+          "name": "Estación 2 de Mayo al Norte"
+        },
+        {
+          "troncal": 37,
+          "name": "Estación 2 de Mayo al Sur"
+        },
+        {
+          "troncal": 38,
+          "name": "Estación Quilca - El Peruano"
+        },
+        {
+          "troncal": 39,
+          "name": "Estación España"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        }
+      ]
+    },
+    {
+      "name": "Expreso 2",
+      "direction": "north",
+      "color": "#FF6B00",
+      "description": "Expreso 2",
+      "stops": [
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        },
+        {
+          "troncal": 22,
+          "name": "Estación Independencia"
+        },
+        {
+          "troncal": 26,
+          "name": "Estación Honorio Delgado"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 35,
+          "name": "Estación Colmena"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        },
+        {
+          "troncal": 44,
+          "name": "Estación Javier Prado"
+        },
+        {
+          "troncal": 48,
+          "name": "Estación Angamos"
+        },
+        {
+          "troncal": 51,
+          "name": "Estación 28 de Julio"
+        }
+      ]
+    },
+    {
+      "name": "Expreso 3",
+      "direction": "north",
+      "color": "#FF6B00",
+      "description": "Expreso 3",
+      "stops": [
+        {
+          "troncal": 59,
+          "name": "Terminal Matellini"
+        },
+        {
+          "troncal": 55,
+          "name": "Estación Unión"
+        },
+        {
+          "troncal": 51,
+          "name": "Estación 28 de Julio"
+        },
+        {
+          "troncal": 44,
+          "name": "Estación Javier Prado"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        },
+        {
+          "troncal": 35,
+          "name": "Estación Colmena"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 26,
+          "name": "Estación Honorio Delgado"
+        },
+        {
+          "troncal": 22,
+          "name": "Estación Independencia"
+        },
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        }
+      ]
+    },
+    {
+      "name": "Expreso 5",
+      "direction": "north",
+      "color": "#FF6B00",
+      "description": "Expreso 5",
+      "stops": [
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        },
+        {
+          "troncal": 22,
+          "name": "Estación Independencia"
+        },
+        {
+          "troncal": 26,
+          "name": "Estación Honorio Delgado"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 35,
+          "name": "Estación Colmena"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        },
+        {
+          "troncal": 44,
+          "name": "Estación Javier Prado"
+        },
+        {
+          "troncal": 48,
+          "name": "Estación Angamos"
+        },
+        {
+          "troncal": 52,
+          "name": "Estación Plaza de Flores"
+        }
+      ]
+    },
+    {
+      "name": "Expreso 10",
+      "direction": "north",
+      "color": "#FF6B00",
+      "description": "Expreso 10",
+      "stops": [
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        },
+        {
+          "troncal": 22,
+          "name": "Estación Independencia"
+        },
+        {
+          "troncal": 26,
+          "name": "Estación Honorio Delgado"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 35,
+          "name": "Estación Colmena"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        }
+      ]
+    },
+    {
+      "name": "Expreso 11",
+      "direction": "north",
+      "color": "#FF6B00",
+      "description": "Expreso 11",
+      "stops": [
+        {
+          "troncal": 1,
+          "name": "Terminal Chimpu Ocllo"
+        },
+        {
+          "troncal": 5,
+          "name": "Estación Los Incas"
+        },
+        {
+          "troncal": 9,
+          "name": "Estación Andrés Belaúnde"
+        },
+        {
+          "troncal": 11,
+          "name": "Estación 22 de Agosto"
+        },
+        {
+          "troncal": 13,
+          "name": "Estación Las Vegas"
+        },
+        {
+          "troncal": 15,
+          "name": "Estación Universidad"
+        }
+      ]
+    },
+    {
+      "name": "Super Expreso",
+      "direction": "north",
+      "color": "#FF0000",
+      "description": "Super Expreso",
+      "stops": [
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        },
+        {
+          "troncal": 48,
+          "name": "Estación Angamos"
+        },
+        {
+          "troncal": 51,
+          "name": "Estación 28 de Julio"
+        }
+      ]
+    },
+    {
+      "name": "Super Expreso Norte",
+      "direction": "north",
+      "color": "#FF0000",
+      "description": "Super Expreso Norte",
+      "stops": [
+        {
+          "troncal": 59,
+          "name": "Terminal Matellini"
+        },
+        {
+          "troncal": 48,
+          "name": "Estación Angamos"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        }
+      ]
+    },
+    {
+      "name": "Lechucero L",
+      "direction": "north",
+      "color": "#800080",
+      "description": "Lechucero L (nocturno)",
+      "stops": [
+        {
+          "troncal": 19,
+          "name": "Terminal Naranjal"
+        },
+        {
+          "troncal": 22,
+          "name": "Estación Independencia"
+        },
+        {
+          "troncal": 26,
+          "name": "Estación Honorio Delgado"
+        },
+        {
+          "troncal": 30,
+          "name": "Estación Ramón Castilla"
+        },
+        {
+          "troncal": 35,
+          "name": "Estación Colmena"
+        },
+        {
+          "troncal": 40,
+          "name": "Estación Central"
+        },
+        {
+          "troncal": 44,
+          "name": "Estación Javier Prado"
+        },
+        {
+          "troncal": 48,
+          "name": "Estación Angamos"
+        },
+        {
+          "troncal": 51,
+          "name": "Estación 28 de Julio"
+        },
+        {
+          "troncal": 55,
+          "name": "Estación Unión"
+        },
+        {
+          "troncal": 59,
+          "name": "Terminal Matellini"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "totalStations": 47,
+    "totalRoutes": 11,
+    "source": "RutaLima + estimated service patterns",
+    "generatedAt": "2026-11-29T19:33:16.031Z"
+  }
+}

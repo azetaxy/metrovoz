@@ -1,0 +1,165 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:  # Manual trigger
+
+jobs:
+  build:
+    name: Build APK (Debug/Release unsigned)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: 'gradle'
+
+      - name: Install dependencies
+        run: npm ci
+        working-directory: ./metrovoz-app
+
+      - name: Setup Expo
+        uses: expo/expo-github-action@v8
+        with:
+          expo-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: Prebuild Android
+        run: npx expo prebuild --platform android --clean
+        working-directory: ./metrovoz-app
+
+      - name: Make gradlew executable
+        run: chmod +x android/gradlew
+        working-directory: ./metrovoz-app
+
+      - name: Build Release APK (unsigned)
+        run: ./gradlew assembleRelease
+        working-directory: ./metrovoz-app/android
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: metrovoz-apk-unsigned
+          path: metrovoz-app/android/app/build/outputs/apk/release/*.apk
+          retention-days: 30
+
+  # ============================================
+  # BUILD FIRMADO PARA PLAY STORE (requiere secrets)
+  # ============================================
+  build-signed:
+    name: Build Signed AAB (Play Store)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && secrets.KEYSTORE_BASE64 != ''
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: 'gradle'
+
+      - name: Install dependencies
+        run: npm ci
+        working-directory: ./metrovoz-app
+
+      - name: Setup Expo
+        uses: expo/expo-github-action@v8
+        with:
+          expo-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: Prebuild Android
+        run: npx expo prebuild --platform android --clean
+        working-directory: ./metrovoz-app
+
+      - name: Decode Keystore
+        run: |
+          echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > metrovoz-app/android/app/metrovoz-release-key.jks
+        working-directory: ./metrovoz-app
+
+      - name: Configure Signing
+        run: |
+          cat >> metrovoz-app/android/app/build.gradle << 'SIGNING_EOF'
+
+android {
+    // ... existing config ...
+    
+    signingConfigs {
+        release {
+            storeFile file('metrovoz-release-key.jks')
+            storePassword System.getenv("KEYSTORE_PASSWORD")
+            keyAlias System.getenv("KEY_ALIAS")
+            keyPassword System.getenv("KEY_PASSWORD")
+        }
+    }
+    
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+SIGNING_EOF
+        working-directory: ./metrovoz-app
+
+      - name: Make gradlew executable
+        run: chmod +x android/gradlew
+        working-directory: ./metrovoz-app
+
+      - name: Build Signed AAB
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: ./gradlew bundleRelease
+        working-directory: ./metrovoz-app/android
+
+      - name: Upload Signed AAB
+        uses: actions/upload-artifact@v4
+        with:
+          name: metrovoz-aab-signed
+          path: metrovoz-app/android/app/build/outputs/bundle/release/*.aab
+          retention-days: 30
+
+      - name: Upload Signed APK (also generated)
+        uses: actions/upload-artifact@v4
+        with:
+          name: metrovoz-apk-signed
+          path: metrovoz-app/android/app/build/outputs/apk/release/*.apk
+          retention-days: 30
+
+      - name: Upload mapping file
+        uses: actions/upload-artifact@v4
+        with:
+          name: metrovoz-mapping
+          path: metrovoz-app/android/app/build/outputs/mapping/release/*.txt
+          retention-days: 30

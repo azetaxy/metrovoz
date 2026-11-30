@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "MetroVoz",
+    "slug": "metrovoz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "MetroVoz necesita tu ubicación para alertarte de las paradas del Metropolitano",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "MetroVoz rastrea tu viaje en segundo plano para avisarte cuando llegues a tu destino",
+        "UIBackgroundModes": [
+          "location",
+          "fetch"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#007BFF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.metrovoz"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "MetroVoz rastrea tu viaje en segundo plano para avisarte cuando llegues a tu destino",
+          "locationWhenInUsePermission": "MetroVoz necesita tu ubicación para alertarte de las paradas del Metropolitano"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#007BFF",
+          "sounds": [
+            "./assets/notification_sound.wav"
+          ]
+        }
+      ],
+      [
+        "expo-task-manager",
+        {}
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "metrovoz-metropolitano"
+      }
+    }
+  }
+}
